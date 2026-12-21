@@ -36,3 +36,61 @@ Text (word) vectors are very high dimensional, but if we plot them out on our gr
 
 
 This is how vector databases measure the difference between any two data points. And you can do this with any data you can represent as vectors. This same approach works for images, text, videos, audio, and et cetera.
+
+## Weaviate Vector database
+This is an open-source vector database (with a core licensed under BSD-3-Clause) that stores objects, metadata, and vectors together to facilitate semantic search, RAG (Retrieval-Augmented Generation), and memory for AI agents.
+
+Key Features
+
+• Hybrid Search: Combines semantic vector search with keyword-based search (BM25), incorporating metadata filtering and re-ranking.
+• Embedding Management: Supports importing pre-existing vectors or automatically generating them during data ingestion via built-in modules (e.g., OpenAI, Cohere, Hugging Face, or local models like Ollama/Model2Vec).
+• Indexing and Scaling: Offers sharding, replication, flat indexes for smaller datasets, and HNSW indexes for large-scale data, as well as multi-tenancy support for data isolation.
+
+## Vector database types
+
+1. Weaviate
+
+Advantages
+- Built-in vectorization integrations.
+- Image and text similarity search.
+- Hybrid search (semantic + keyword).
+- Metadata filtering.
+- Supports your existing CLIP workflow.
+Disadvantages
+- More configuration when combining different vectorization models.
+- Some vectorizer integrations require separate inference services.
+
+2. Qdrant
+
+Advantages
+- Named vectors for different embedding models.
+- Excellent metadata filtering.
+- Dense and sparse vector search.
+- Hybrid retrieval.
+- Full control over embedding generation.
+Disadvantages
+- You generally implement your own embedding pipeline.
+- Document parsing and model orchestration are external responsibilities.
+
+3. Milvus
+
+Advantages
+- Designed for large-scale vector workloads.
+- Multiple vector types and indexing options.
+- Supports multimodal search architectures.
+Disadvantages
+- More infrastructure complexity.
+- Probably unnecessary for an initial project.
+
+4. Pinecone
+
+Advantages
+- Managed infrastructure.
+- Minimal database maintenance.
+- Dense and sparse vector retrieval.
+Disadvantages
+- Less control over self-hosted infrastructure.
+- Cloud-service costs and vendor dependency.
+
+![alt text](<VectorDB comparation.png>)
+
