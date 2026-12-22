@@ -94,3 +94,7 @@ Disadvantages
 
 ![alt text](<VectorDB comparation.png>)
 
+Finished the learning path “Vector Databases Professional Certificate by Weaviate”! Check it out: https://www.linkedin.com/learning/certificates/b969160ed47e03409560582a01f268ab00475391dfad868f6c7638aba351b3c6?trk=share_certificate 
+
+Finished the course “Vector Databases in Practice: Deep Dive” by JP Hwang! Check it out: https://www.linkedin.com/learning/certificates/2a851aebf1800fc4bbd5a8b32ae79fc62855a02a1f6d7601fd649a60c5a74daf?trk=share_certificate #databasedevelopment #vectordatabases #artificialintelligence.
+
